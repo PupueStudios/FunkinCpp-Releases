@@ -23,8 +23,8 @@ Shaders are not supported (on the wii version), same as videos.
 
 - Download the VPK from the releases page
 - Grab the Funkin' assets from [here](https://github.com/FunkinCrew/funkin.assets/tree/724eba9de9e76761d9cefd52169926bc51c760a5)
-- Extract them to ux0:data/FunkinCpp
-- Instal the game & then play!
+- Extract them to ux0:data/FunkinCpp/assets
+- Install the game & then play!
 
 ### Wii
 
