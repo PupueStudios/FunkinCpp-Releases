@@ -19,6 +19,9 @@ Shaders are not supported (on the wii version), same as videos.
 
 ## SETUP
 
+> [!CAUTION]
+> IF you decide to grab the assets folder from your local copy of Funkin', you won't be able to play "Spaghetti" due to the fact the song itself is embedded into the executable in the original game!
+
 ### PSVita
 
 - Download the VPK from the releases page
