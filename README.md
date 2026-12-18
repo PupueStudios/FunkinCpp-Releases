@@ -3,7 +3,7 @@
 A reimplementation of Friday Night Funkin' for the PSVita & Nintendo Wii.
 
 > [!CAUTION]
-> This project was made with AI assistance.
+> This project was made with AI assistance. | Funkin' Cpp's Wii port is discontinued and will no longer be updated.
 
 The Wii version needs to load in cache all the images and heavy files, first boot might take a few mins; same for when you add mods.
 
